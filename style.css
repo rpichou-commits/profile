@@ -1,0 +1,113 @@
+body {
+  background-color: #ffffff;
+  font-family: "Saira Stencil One", sans-serif;
+  color: #091413;
+  font-size: 17.5px;
+  line-height:1.6;
+}
+
+h1, h2, h3 {
+  color: #091413;
+  font-family: "Saira Stencil", sans-serif;
+}
+
+h1 {
+  font-size: 32px;
+  line-height: 2;
+}
+
+h2 {
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+h3 {
+  font-size: 18px;
+  line-height:1.6;
+}
+
+a {
+  text-decoration: none;
+  color:#14C38E;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+a:hover {
+  color:#B8F1B0;
+}
+
+.card {
+    background-color: #E3FCBF;
+    padding: 40px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+    margin: 20px 0px;
+    text-align: center;
+}
+
+.container {
+  width: 500px;
+  margin: 40px auto;
+}
+
+.fa-brands.fa-linkedin {
+  font-size: 40px;
+}
+
+
+.img-circle {
+  border-radius: 50%;
+}
+
+.btn-green {
+    background-color: #14C38E;
+    color: white;
+    padding: 15px 15px;
+    border-radius: 4px;
+}
+
+.btn-green:hover {
+    background-color: #B8F1B0;
+    color: white;
+}
+
+.list-inline > li {
+  display: inline-block;
+  padding: 0px 15px;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+
+#image-getpro {
+  border-radius: 50%;
+  width: 40px;
+}
+
+@media (min-width: 700px) and (max-width: 960px) {
+  /* For a screen < 960px, this CSS will be read */
+  .container {
+    width: 500px;
+  }
+}
+
+@media (min-width: 350px) and (max-width: 699px) {
+  /* For a screen < 720px, this CSS will be read */
+  .container {
+    width: 400px;
+  }
+}
+
+@media (max-width: 349px) {
+  /* For a screen < 540px, this CSS will be read */
+  .container {
+    width: 300px;
+  }
+}
